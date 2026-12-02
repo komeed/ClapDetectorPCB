@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 4.0,
-          "height": 5.0,
-          "width": 5.0
+          "drill": 0.0,
+          "height": 0.6,
+          "width": 1.95
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -172,6 +172,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -183,6 +184,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -194,6 +196,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -519,9 +522,9 @@
     },
     "net_colors": {
       "GND": "rgb(8, 0, 255)",
-      "VCC": "rgb(255, 2, 0)"
+      "VCC": "rgb(74, 255, 0)"
     },
-    "netclass_assignments": null,
+    "netclass_assignments": {},
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -653,7 +656,7 @@
         "uuid": "a9e28604-8006-42a0-85f5-c1dddeb9dfef"
       }
     ],
-    "used_designators": "#PWR19,R9",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
